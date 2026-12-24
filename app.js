@@ -464,7 +464,7 @@ const A = {
   async exportAll() {
     const out = { app: 'conti-miei', version: 1, date: today() };
     for (const s of db.STORES) if (s !== 'meta') out[s] = await db.all(s);
-    const f = new File([JSON.stringify(out)], `conti-miei-${today()}.json`, { type: 'application/json' });
+    const f = new File([JSON.stringify(out)], `finanze-${today()}.json`, { type: 'application/json' });
     try {
       if (navigator.canShare?.({ files: [f] })) await navigator.share({ files: [f] });
       else { const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }

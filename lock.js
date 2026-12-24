@@ -11,8 +11,8 @@ export async function available() {
 }
 export async function register() {
   const c = await navigator.credentials.create({ publicKey: {
-    challenge: rnd(32), rp: { name: 'Conti miei' },
-    user: { id: rnd(16), name: 'Conti miei', displayName: 'Conti miei' },
+    challenge: rnd(32), rp: { name: 'Finanze' },
+    user: { id: rnd(16), name: 'Finanze', displayName: 'Finanze' },
     pubKeyCredParams: [{ type: 'public-key', alg: -7 }, { type: 'public-key', alg: -257 }],
     authenticatorSelection: { authenticatorAttachment: 'platform', userVerification: 'required', residentKey: 'preferred' },
     attestation: 'none', timeout: 60000 } });

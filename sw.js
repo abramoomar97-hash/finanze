@@ -1,5 +1,5 @@
 // Prima la rete (cosi' gli aggiornamenti arrivano subito), poi la copia salvata se sei offline.
-const CACHE = 'conti-miei-v3';
+const CACHE = 'conti-miei-v4';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'lib.js', 'db.js', 'lock.js', 'icons.js',
   'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => {
